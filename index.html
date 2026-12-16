@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billboards en Puerto Rico · Ashly Cruz</title>
+<meta name="claude:search" content="Catálogo de billboards digitales en todo Puerto Rico con foto, ubicación, vistas diarias, precio por día y disponibilidad de los próximos 30 días. Los clientes filtran por región, pueblo, tamaño, precio y fechas, guardan los que les gustan y envían una solicitud para que la vendedora los contacte con una propuesta. Negro y rojo, estilo de catálogo.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fustat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e0e0e;--card:#181717;--line:#2c2a2a;--ink:#f6f4f4;--mute:#a8a2a2;--red:#ed3c3c;--ok:#3ccf7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Fustat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.02;margin:0}
+a{color:var(--red)}button,select,input,textarea{font:inherit;font-size:16px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header.top{position:sticky;top:0;z-index:20;background:rgba(14,14,14,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
+header.top svg{width:92px;flex:none}
+header.top .who{font-size:13px;color:var(--mute);line-height:1.25}
+header.top .cta .sm{display:none}
+@media(max-width:600px){header.top .wrap{gap:10px}header.top svg{width:72px}header.top .who{font-size:11px;min-width:0}header.top .cta{padding:9px 14px;font-size:13px}header.top .cta .lg{display:none}header.top .cta .sm{display:inline}}
+header.top .cta{margin-left:auto;flex:none;background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;white-space:nowrap}
+.hero{background:var(--red);color:#fff}
+.hero .wrap{padding:40px 18px 34px;display:grid;gap:22px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end}
+.hero h1{font-size:clamp(44px,8vw,92px);line-height:.9}
+.hero p{margin:12px 0 0;font-size:18px;max-width:560px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stats div{background:#0e0e0e;border-radius:16px;padding:14px}
+.stats b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:40px;line-height:1}
+.stats span{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="top"><div class="wrap"><svg viewBox="0 0 100 34" role="img" aria-label="bMedia"><path d="M0 34V0h38v10.9c1-1 2.3-1.6 3.6-1.7 1.7 0 3.6 1.1 3.6 4.6V23s0 3.6-3.1 3.9c-1.7.3-3.4-.4-4.3-1.8V27h-3.5V3.9H4v26.4h92.1V3.9H41.7V0H100v34H0zm38-20.9v9.6c.4.7 1.300 1.1 2.2 1 .7-.1 1.3-.7 1.4-1.4v-8.5s.1-1.7-1.4-1.8H40c-.8 0-1.6.4-2 1.1zm41 13.3V10.8h3.4v15.6H79zm-18.7 0V10.8h7.8v2.8h-5v3.1h3.4v2.9h-3.4v3.8h5v3h-7.8zm-4 0V17l-1.7 9.4H53L51 17v9.4h-3V10.8h4.1l1.6 7.5 1.7-7.5h4v15.6h-3.1zm33 0l-.5-3.4h-2.2l-.6 3.4h-2.9l2.5-15.6h3.7l2.9 15.6h-2.9zm-2.5-6.5h1.6l-.8-4.2-.8 4.2zm-17.6 6.5V10.8H74c3.4 0 3.5 3.9 3.5 3.9v7.1c0 4.5-3.7 4.6-3.7 4.6h-4.6zm2.9-2.9h1.2c.8-.1 1.3-.8 1.2-1.6v-7s0-1.1-.7-1.1h-1.7v9.7z" fill="#ed3c3c"/></svg><div class="who">Ashly Cruz<br>Sales Partner · bGig by bMedia</div><a class="cta" href="#contacto"><span class="lg">Quiero que me contacten</span><span class="sm">Contáctame</span></a></div></header>
+<section class="hero"><div class="wrap"><div><h1>Billboards digitales en todo Puerto Rico</h1><p>Mira cada billboard con foto, ubicación, precio por día y disponibilidad. Guarda los que te gusten y te preparo una propuesta.</p></div>
+<div class="stats"><div><b id="sCount">—</b><span>billboards</span></div><div><b id="sMin">—</b><span>desde / día</span></div><div><b id="sUpd">—</b><span>actualizado</span></div></div></div></section>
+
+<style>
+.how{border-bottom:1px solid var(--line)}
+.how .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:22px 18px}
+.how .wrap>div{display:flex;gap:12px;align-items:flex-start}
+.how b{font-family:'Bebas Neue';font-weight:400;font-size:34px;color:var(--red);line-height:1}
+.how h3{font-size:22px}.how p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.how .wrap{grid-template-columns:1fr}}
+</style>
+<section class="how"><div class="wrap">
+<div><b>1</b><div><h3>Escoge</h3><p>Filtra por zona, tamaño, precio y fechas. Toca "Me interesa" en los que te gusten.</p></div></div>
+<div><b>2</b><div><h3>Envíame tu solicitud</h3><p>Dime para qué es, tus fechas y tu presupuesto.</p></div></div>
+<div><b>3</b><div><h3>Recibe tu propuesta</h3><p>Te contacto con la cotización y te ayudo con todo.</p></div></div>
+</div></section>
+
+<style>
+.filters{position:sticky;top:64px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.filters .wrap{display:flex;flex-wrap:wrap;gap:8px;padding:12px 18px;align-items:end}
+.fl{display:flex;flex-direction:column;gap:3px;flex:1 1 150px}
+.fl label{font-size:12px;color:var(--mute)}
+.fl select,.fl input{height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
+.fl select:focus,.fl input:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;flex:1 1 100%}
+.chip{height:40px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:0 14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.count{font-size:14px;color:var(--mute);padding:14px 0 4px}
+.more{display:none}
+@media(max-width:760px){.filters{position:static}.fl{flex:1 1 calc(50% - 8px)}}
+</style>
+<section class="filters" aria-label="Filtros"><div class="wrap">
+<div class="chips" id="regs" role="group" aria-label="Región"></div>
+<div class="fl"><label for="fTown">Pueblo</label><select id="fTown"><option value="">Todos</option></select></div>
+<div class="fl"><label for="fSize">Tamaño</label><select id="fSize"><option value="">Todos</option><option>Junior Bulletin</option><option>Bulletin</option><option>Vertical</option><option>Super Digital Wall</option></select></div>
+<div class="fl"><label for="fMax">Precio máximo / día</label><select id="fMax"><option value="">Cualquiera</option><option value="50">$50</option><option value="85">$85</option><option value="120">$120</option><option value="250">$250</option><option value="500">$500</option></select></div>
+<div class="fl"><label for="fFrom">Desde</label><input type="date" id="fFrom"></div>
+<div class="fl"><label for="fTo">Hasta</label><input type="date" id="fTo"></div>
+<div class="fl"><label for="fQ">Buscar</label><input id="fQ" placeholder="Baldorioty, Plaza…"></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;padding:8px 0 40px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card.sel{border-color:var(--red)}
+.ph{position:relative;aspect-ratio:16/9;background:#111}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;border-radius:999px;padding:4px 11px 1px;font-family:'Bebas Neue';font-size:18px}
+.pm{position:absolute;right:10px;top:10px;background:#fff;color:#0e0e0e;border-radius:999px;padding:4px 10px 1px;font-family:'Bebas Neue';font-size:16px}
+.pr{position:absolute;right:10px;bottom:10px;background:#0e0e0e;border-radius:12px;padding:5px 10px 1px;font-family:'Bebas Neue';font-size:30px;line-height:1}.pr small{font-size:15px;color:var(--mute)}
+.bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.bd h3{font-size:25px}.bd .w{font-size:13px;color:var(--mute)}
+.faces{display:flex;flex-direction:column;gap:4px}
+.face{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;border-top:1px solid var(--line);padding-top:5px}
+.av{font-weight:700}.av.y{color:var(--ok)}.av.n{color:#f0a24a}
+.row{display:flex;gap:8px;margin-top:auto;align-items:center}
+.row .v{font-size:13px;color:var(--mute);margin-right:auto}.row .v b{display:block;color:var(--ink);font-family:'Bebas Neue';font-weight:400;font-size:24px;line-height:1}
+.btn{height:44px;border-radius:12px;border:1.5px solid var(--red);background:transparent;color:var(--ink);padding:0 14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.btn.on,.btn.solid{background:var(--red);color:#fff}
+.map{font-size:13px}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+</style>
+<main class="wrap"><div class="count" id="count" aria-live="polite"></div><div class="grid" id="grid"></div></main>
+
+<style>
+.tray{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;background:#fff;color:#0e0e0e;border-radius:999px;padding:8px 8px 8px 18px;display:none;align-items:center;gap:12px;box-shadow:0 12px 40px rgba(0,0,0,.5);max-width:calc(100% - 24px)}
+.tray.on{display:flex}.tray span{font-weight:700;font-size:14px}
+.tray a{background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;white-space:nowrap}
+</style>
+<div class="tray" id="tray"><span id="trayT"></span><a href="#contacto">Pedir propuesta</a></div>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact .wrap{padding:44px 18px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px}
+.contact h2{font-size:clamp(40px,6vw,68px)}
+.contact p{margin:10px 0 0}
+.contact .alt{margin-top:18px;background:#0e0e0e;border-radius:16px;padding:16px;font-size:15px}
+.contact .alt a{color:#fff;font-weight:700}
+form{background:#0e0e0e;border-radius:20px;padding:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+form .full{grid-column:1/-1}
+form label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+form input,form select,form textarea{border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:10px;min-height:44px}
+form textarea{min-height:90px;resize:vertical}
+.selList{font-size:14px;color:var(--ink);background:var(--card);border-radius:12px;padding:10px;border:1.5px dashed var(--line)}
+.out{grid-column:1/-1;display:none;flex-direction:column;gap:10px}
+.out.on{display:flex}
+.out pre{white-space:pre-wrap;background:var(--card);border-radius:12px;padding:12px;font:14px/1.5 Fustat,sans-serif;margin:0}
+.out .acts{display:flex;flex-wrap:wrap;gap:8px}
+.out .acts a,.out .acts button{height:44px;display:inline-flex;align-items:center;border-radius:12px;padding:0 14px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+.out .acts .m{background:var(--red);color:#fff}.out .acts .c{background:#fff;color:#0e0e0e}.out .acts .i{background:var(--card);color:#fff;border:1.5px solid var(--line)}
+.err{grid-column:1/-1;color:#ffb0b0;font-size:14px;display:none}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contacto"><div class="wrap">
+<div><h2>Quiero que me contacten</h2><p>Llena tus datos y lo que necesitas. Te contacto con una propuesta hecha a tu medida: billboards, fechas y presupuesto.</p>
+<div class="alt">También puedes escribirme directo:<br>Email: <a href="mailto:ashlycruz.bgigbybmedia@gmail.com">ashlycruz.bgigbybmedia@gmail.com</a><br>Instagram: <a href="https://ig.me/m/ashlycruz.bmedia">@ashlycruz.bmedia</a></div></div>
+<form id="form" novalidate>
+<label>Nombre<input id="cName" autocomplete="name" required></label>
+<label>Negocio / marca<input id="cBiz" autocomplete="organization"></label>
+<label>Teléfono<input id="cTel" type="tel" autocomplete="tel"></label>
+<label>Email<input id="cMail" type="email" autocomplete="email"></label>
+<label>¿Para qué es el billboard?<select id="cFor"><option value="">Escoge</option><option>Mi negocio</option><option>Música / artista</option><option>Evento o concierto</option><option>Certamen</option><option>Clases o talleres</option><option>Restaurante</option><option>Otro</option></select></label>
+<label>Zona de interés<select id="cZone"><option value="">Escoge</option><option>Metro (San Juan, Guaynabo, Bayamón, Carolina)</option><option>Norte</option><option>Este</option><option>Sur</option><option>Oeste</option><option>Toda la isla</option></select></label>
+<label>Fecha de inicio<input id="cFrom" type="date"></label>
+<label>Fecha final<input id="cTo" type="date"></label>
+<label class="full">Presupuesto<select id="cBud"><option value="">Escoge</option><option>Menos de $500</option><option>$500 – $1,000</option><option>$1,000 – $2,500</option><option>$2,500 – $5,000</option><option>Más de $5,000</option><option>No estoy seguro/a</option></select></label>
+<div class="full"><div style="font-size:13px;color:var(--mute);margin-bottom:4px">Billboards que me interesan</div><div class="selList" id="selList">Ninguno todavía. Toca "Me interesa" en los billboards que te gusten.</div></div>
+<label class="full">Algo más<textarea id="cMsg" placeholder="Cuéntame de tu campaña"></textarea></label>
+<p class="err" id="err" role="alert">Escribe tu nombre y un teléfono o email para poder contactarte.</p>
+<button class="btn solid full" type="submit" style="height:50px">Preparar mi solicitud</button>
+<div class="out" id="out" aria-live="polite"><div>Tu solicitud está lista. Envíala por email o cópiala y mándamela por Instagram:</div><pre id="msg"></pre>
+<div class="acts"><a class="m" id="mail" href="#">Enviar por email</a><button type="button" class="c" id="copy">Copiar mensaje</button><a class="i" href="https://ig.me/m/ashlycruz.bmedia">Abrir Instagram</a></div>
+<div style="font-size:13px">Si el botón de email no abre, copia el mensaje y envíalo a ashlycruz.bgigbybmedia@gmail.com</div></div>
+</form>
+</div></section>
+
+<style>
+footer{padding:26px 0 90px;font-size:13px;color:var(--mute)}
+footer p{margin:6px 0}
+</style>
+<footer><div class="wrap"><p>Catálogo de Ashly Cruz, Sales Partner de bMedia (programa bGig). Precios por día y disponibilidad según el sistema de bMedia, actualizados a diario; se confirman al reservar. Vistas = circulación diaria efectiva estimada por bMedia. Cada billboard es digital: tu anuncio de 6 segundos rota todo el día.</p><p id="fUpd"></p></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-US');
+const REGS=['Todas','Metro','Norte','Este','Sur','Oeste'];
+let D=null,reg='Todas',sel=new Set();
+try{sel=new Set(JSON.parse(localStorage.getItem('abm_sel')||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem('abm_sel',JSON.stringify([...sel]))}catch(e){}};
+function dIdx(v){if(!v||!D)return null;const a=new Date(D.start+'T00:00:00'),b=new Date(v+'T00:00:00');return Math.round((b-a)/864e5)}
+function fdate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('es-PR',{day:'numeric',month:'short'})}
+function avail(face,i0,i1){
+  const a=face.a;
+  if(i0==null){const t=a.indexOf('1');return t===0?{ok:true,txt:'Disponible'}:t>0?{ok:false,txt:'Disponible desde '+fdate(addDays(D.start,t))}:{ok:false,txt:'Sin espacio 30 días'}}
+  const lo=Math.max(0,i0),hi=Math.min(a.length-1,i1==null?i0:i1);
+  if(lo>a.length-1)return {ok:false,txt:'Consultar'};
+  const ok=a.slice(lo,hi+1).indexOf('0')<0;return {ok,txt:ok?'Disponible':'No disponible'}
+}
+function addDays(s,n){const [y,m,d]=s.split('-').map(Number);const x=new Date(y,m-1,d+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
+function render(){
+  if(!D)return;
+  const town=$('fTown').value,size=$('fSize').value,max=+$('fMax').value||0,q=$('fQ').value.trim().toLowerCase();
+  const i0=dIdx($('fFrom').value),i1=dIdx($('fTo').value||$('fFrom').value);
+  let out=[];
+  for(const b of D.b){
+    if(reg!=='Todas'&&b.g!==reg)continue;
+    if(town&&b.t!==town)continue;
+    if(size&&b.s!==size)continue;
+    if(max&&b.p>max)continue;
+    if(q&&!(b.n+' '+b.r+' '+b.t).toLowerCase().includes(q))continue;
+    const fa=b.f.map(f=>({f,av:avail(f,i0,i1)}));
+    if(i0!=null&&!fa.some(x=>x.av.ok))continue;
+    out.push({b,fa});
+  }
+  $('count').textContent=out.length+' billboards'+(i0!=null?' disponibles en tus fechas':'');
+  $('grid').innerHTML=out.length?out.map(({b,fa})=>{
+    const on=sel.has(b.k);
+    return `<article class="card${on?' sel':''}"><div class="ph"><img loading="lazy" src="img/${esc(b.k)}.jpg" alt="Billboard ${esc(b.n)}" onerror="this.style.visibility='hidden'"><span class="tag">${esc(b.s)}</span>${b.pm?'<span class="pm">Prime</span>':''}<span class="pr">$${b.p}<small>/día</small></span></div>
+<div class="bd"><h3>${esc(b.n)}</h3><div class="w">${esc(b.r)} · ${esc(b.t)} · <a class="map" href="https://www.google.com/maps?q=${b.la},${b.lo}">Ver en mapa</a></div>
+<div class="faces">${fa.map(({f,av})=>`<div class="face"><span>${f.d} · $${f.p}/día</span><span class="av ${av.ok?'y':'n'}">${esc(av.txt)}</span></div>`).join('')}</div>
+<div class="row"><div class="v"><b>${fmt(b.v)}</b>vistas al día</div><button class="btn${on?' on':''}" data-k="${esc(b.k)}" aria-pressed="${on}">${on?'✓ Guardado':'Me interesa'}</button></div></div></article>`}).join(''):'<div class="empty">No hay billboards con esos filtros. Prueba otras fechas o zona.</div>';
+}
+function tray(){
+  const n=sel.size;$('tray').classList.toggle('on',n>0);$('trayT').textContent=n+(n===1?' billboard guardado':' billboards guardados');
+  const names=D?D.b.filter(b=>sel.has(b.k)).map(b=>b.n+' ('+b.t+') – $'+b.p+'/día'):[];
+  $('selList').textContent=names.length?names.join('\n'):'Ninguno todavía. Toca "Me interesa" en los billboards que te gusten.';
+  $('selList').style.whiteSpace='pre-line';
+}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);save();render();tray()});
+['fTown','fSize','fMax','fFrom','fTo'].forEach(id=>$(id).addEventListener('change',render));
+$('fQ').addEventListener('input',render);
+$('regs').innerHTML=REGS.map(r=>`<button type="button" class="chip" aria-pressed="${r===reg}" data-r="${r}">${r}</button>`).join('');
+$('regs').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;reg=b.dataset.r;$('regs').querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.r===reg));render()});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  if(!v('cName')||!(v('cTel')||v('cMail'))){$('err').style.display='block';return}
+  $('err').style.display='none';
+  const names=D?D.b.filter(b=>sel.has(b.k)).map(b=>'- '+b.n+' ('+b.t+') $'+b.p+'/día'):[];
+  const L=['Hola Ashly, quiero una propuesta de billboards.','','Nombre: '+v('cName')];
+  if(v('cBiz'))L.push('Negocio / marca: '+v('cBiz'));
+  if(v('cTel'))L.push('Teléfono: '+v('cTel'));
+  if(v('cMail'))L.push('Email: '+v('cMail'));
+  if(v('cFor'))L.push('Es para: '+v('cFor'));
+  if(v('cZone'))L.push('Zona: '+v('cZone'));
+  if(v('cFrom')||v('cTo'))L.push('Fechas: '+(v('cFrom')||'?')+' a '+(v('cTo')||'?'));
+  if(v('cBud'))L.push('Presupuesto: '+v('cBud'));
+  if(names.length)L.push('','Billboards que me interesan:',...names);
+  if(v('cMsg'))L.push('','Mensaje: '+v('cMsg'));
+  const msg=L.join('\n');
+  $('msg').textContent=msg;
+  $('mail').href='mailto:ashlycruz.bgigbybmedia@gmail.com?subject='+encodeURIComponent('Solicitud de propuesta de billboards – '+v('cName'))+'&body='+encodeURIComponent(msg);
+  $('out').classList.add('on');$('out').scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+$('copy').addEventListener('click',()=>{const t=$('msg').textContent;navigator.clipboard.writeText(t).then(()=>{$('copy').textContent='¡Copiado!'},()=>{$('copy').textContent='Selecciona y copia el texto'})});
+fetch('data.json').then(r=>r.json()).then(j=>{
+  D=j;
+  $('sCount').textContent=D.b.length;$('sMin').textContent='$'+Math.min(...D.b.map(b=>b.p));$('sUpd').textContent=fdate(D.updated);
+  $('fUpd').textContent='Última actualización: '+fdate(D.updated)+'. Disponibilidad de '+fdate(D.start)+' a '+fdate(addDays(D.start,29))+'.';
+  const towns=[...new Set(D.b.map(b=>b.t))].sort((a,b)=>a.localeCompare(b,'es'));
+  $('fTown').insertAdjacentHTML('beforeend',towns.map(t=>`<option>${esc(t)}</option>`).join(''));
+  ['fFrom','fTo','cFrom','cTo'].forEach(id=>{$(id).min=D.start});['fFrom','fTo'].forEach(id=>{$(id).max=addDays(D.start,29)});
+  render();tray();
+}).catch(()=>{$('grid').innerHTML='<div class="empty">No se pudo cargar el catálogo. Recarga la página.</div>'});
+}
+</script>
+</body>
+</html>
