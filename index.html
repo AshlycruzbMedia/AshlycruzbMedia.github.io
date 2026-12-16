@@ -34,6 +34,33 @@ header.top .cta{margin-left:auto;flex:none;background:var(--red);color:#fff;text
 .stats b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:40px;line-height:1}
 .stats span{font-size:13px;color:var(--mute)}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+
+.card .ph,.card h3{cursor:pointer}
+.seecal{background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:6px 0 0;font-weight:700;font-size:14px;cursor:pointer;text-align:left}
+dialog#dt{border:0;padding:0;background:var(--card);color:var(--ink);border-radius:20px;width:min(560px,94vw);max-height:92vh;overflow:auto}
+dialog#dt::backdrop{background:rgba(0,0,0,.72)}
+.dt-ph{position:relative;aspect-ratio:16/9;background:#000}.dt-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.dt-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.7);color:#fff;font-size:22px;cursor:pointer}
+.dt-bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:14px}
+.dt-bd h2{font-size:34px}.dt-w{color:var(--mute);font-size:14px}
+.dt-h{font-family:'Bebas Neue',Impact,sans-serif;font-size:21px;letter-spacing:.5px}
+.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.side{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer}
+.side b{display:block;font-size:22px;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.5px}
+.side small{color:var(--mute)}.side[aria-pressed=true]{border-color:var(--red);background:rgba(237,60,60,.12)}
+.cal-m{margin-top:4px}.cal-t{font-weight:700;margin:6px 0}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .wd{font-size:11px;color:var(--mute);text-align:center;font-weight:700}
+.day{aspect-ratio:1;border-radius:9px;border:0;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink);background:#232121;position:relative}
+.day.y{background:rgba(60,207,122,.16);color:#bff3d4}.day.n{background:#2a1d1d;color:#7d6d6d;text-decoration:line-through;cursor:not-allowed}
+.day.x{background:transparent;color:#4b4747;cursor:default}
+.day.in{outline:2px solid var(--red);outline-offset:-2px}.day.edge{background:var(--red);color:#fff;text-decoration:none}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px}
+.sum{border-radius:14px;padding:12px 14px;background:#121111;border:1px solid var(--line);font-size:15px}
+.sum.ok{border-color:rgba(60,207,122,.5)}.sum.bad{border-color:rgba(240,162,74,.6)}
+.sum b.t{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.5px;display:block}
+.dt-act{display:flex;gap:10px;flex-wrap:wrap}.dt-act .btn{flex:1 1 200px}
+.pick{font-size:12.5px;color:var(--ok);font-weight:700}
 </style>
 <header class="top"><div class="wrap"><svg viewBox="0 0 100 34" role="img" aria-label="bMedia"><path d="M0 34V0h38v10.9c1-1 2.3-1.6 3.6-1.7 1.7 0 3.6 1.1 3.6 4.6V23s0 3.6-3.1 3.9c-1.7.3-3.4-.4-4.3-1.8V27h-3.5V3.9H4v26.4h92.1V3.9H41.7V0H100v34H0zm38-20.9v9.6c.4.7 1.300 1.1 2.2 1 .7-.1 1.3-.7 1.4-1.4v-8.5s.1-1.7-1.4-1.8H40c-.8 0-1.6.4-2 1.1zm41 13.3V10.8h3.4v15.6H79zm-18.7 0V10.8h7.8v2.8h-5v3.1h3.4v2.9h-3.4v3.8h5v3h-7.8zm-4 0V17l-1.7 9.4H53L51 17v9.4h-3V10.8h4.1l1.6 7.5 1.7-7.5h4v15.6h-3.1zm33 0l-.5-3.4h-2.2l-.6 3.4h-2.9l2.5-15.6h3.7l2.9 15.6h-2.9zm-2.5-6.5h1.6l-.8-4.2-.8 4.2zm-17.6 6.5V10.8H74c3.4 0 3.5 3.9 3.5 3.9v7.1c0 4.5-3.7 4.6-3.7 4.6h-4.6zm2.9-2.9h1.2c.8-.1 1.3-.8 1.2-1.6v-7s0-1.1-.7-1.1h-1.7v9.7z" fill="#ed3c3c"/></svg><div class="who">Ashly Cruz<br>Sales Partner · bGig by bMedia</div><a class="cta" href="#contacto"><span class="lg">Quiero que me contacten</span><span class="sm">Contáctame</span></a></div></header>
 <section class="hero"><div class="wrap"><div><h1>Billboards digitales en todo Puerto Rico</h1><p>Mira cada billboard con foto, ubicación, precio por día y disponibilidad. Guarda los que te gusten y te preparo una propuesta.</p></div>
@@ -157,15 +184,23 @@ footer p{margin:6px 0}
 </style>
 <footer><div class="wrap"><p>Catálogo de Ashly Cruz, Sales Partner de bMedia (programa bGig). Precios por día y disponibilidad según el sistema de bMedia, actualizados a diario; se confirman al reservar. Vistas = circulación diaria efectiva estimada por bMedia. Cada billboard es digital: tu anuncio de 6 segundos rota todo el día.</p><p id="fUpd"></p></div></footer>
 
+<dialog id="dt" aria-labelledby="dtN"><div class="dt-ph"><img id="dtImg" alt=""><button class="dt-x" id="dtX" aria-label="Cerrar">×</button></div>
+<div class="dt-bd"><div><h2 id="dtN"></h2><div class="dt-w" id="dtW"></div></div>
+<div><div class="dt-h">Precio por día</div><div class="sides" id="dtSides"></div></div>
+<div><div class="dt-h">Escoge tus fechas</div><div class="dt-w">Toca el primer día y luego el último.</div><div id="dtCal"></div>
+<div class="legend"><span><i style="background:rgba(60,207,122,.35)"></i>Disponible</span><span><i style="background:#3a2626"></i>Ocupado</span><span><i style="background:var(--red)"></i>Tus fechas</span></div></div>
+<div class="sum" id="dtSum">Escoge tus fechas para ver si está disponible y el total.</div>
+<div class="dt-act"><button class="btn solid" id="dtGo" type="button">Solicitar estas fechas</button></div></div></dialog>
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>Number(n).toLocaleString('en-US');
 const REGS=['Todas','Metro','Norte','Este','Sur','Oeste'];
-let D=null,reg='Todas',sel=new Set();
+let D=null,reg='Todas',sel=new Set(),picks={};
+try{picks=JSON.parse(localStorage.getItem('abm_pk')||'{}')}catch(e){}
 try{sel=new Set(JSON.parse(localStorage.getItem('abm_sel')||'[]'))}catch(e){}
-const save=()=>{try{localStorage.setItem('abm_sel',JSON.stringify([...sel]))}catch(e){}};
+const save=()=>{try{localStorage.setItem('abm_sel',JSON.stringify([...sel]));localStorage.setItem('abm_pk',JSON.stringify(picks))}catch(e){}};
 function dIdx(v){if(!v||!D)return null;const a=new Date(D.start+'T00:00:00'),b=new Date(v+'T00:00:00');return Math.round((b-a)/864e5)}
 function fdate(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('es-PR',{day:'numeric',month:'short'})}
 function avail(face,i0,i1){
@@ -194,18 +229,19 @@ function render(){
   $('count').textContent=out.length+' billboards'+(i0!=null?' disponibles en tus fechas':'');
   $('grid').innerHTML=out.length?out.map(({b,fa})=>{
     const on=sel.has(b.k);
-    return `<article class="card${on?' sel':''}"><div class="ph"><img loading="lazy" src="img/${esc(b.k)}.jpg" alt="Billboard ${esc(b.n)}" onerror="this.style.visibility='hidden'"><span class="tag">${esc(b.s)}</span>${b.pm?'<span class="pm">Prime</span>':''}<span class="pr">$${b.p}<small>/día</small></span></div>
+    const pk=picks[b.k];return `<article class="card${on?' sel':''}" data-open="${esc(b.k)}"><div class="ph"><img loading="lazy" src="img/${esc(b.k)}.jpg" alt="Billboard ${esc(b.n)}" onerror="this.style.visibility='hidden'"><span class="tag">${esc(b.s)}</span>${b.pm?'<span class="pm">Prime</span>':''}<span class="pr">$${b.p}<small>/día</small></span></div>
 <div class="bd"><h3>${esc(b.n)}</h3><div class="w">${esc(b.r)} · ${esc(b.t)} · <a class="map" href="https://www.google.com/maps?q=${b.la},${b.lo}">Ver en mapa</a></div>
 <div class="faces">${fa.map(({f,av})=>`<div class="face"><span>${f.d} · $${f.p}/día</span><span class="av ${av.ok?'y':'n'}">${esc(av.txt)}</span></div>`).join('')}</div>
+${pk?`<div class="pick">✓ ${esc(pk.d)} · ${fdate(pk.a)} – ${fdate(pk.b)}</div>`:''}<button class="seecal" type="button" data-open="${esc(b.k)}">Ver precios y calendario</button>
 <div class="row"><div class="v"><b>${fmt(b.v)}</b>vistas al día</div><button class="btn${on?' on':''}" data-k="${esc(b.k)}" aria-pressed="${on}">${on?'✓ Guardado':'Me interesa'}</button></div></div></article>`}).join(''):'<div class="empty">No hay billboards con esos filtros. Prueba otras fechas o zona.</div>';
 }
 function tray(){
   const n=sel.size;$('tray').classList.toggle('on',n>0);$('trayT').textContent=n+(n===1?' billboard guardado':' billboards guardados');
-  const names=D?D.b.filter(b=>sel.has(b.k)).map(b=>b.n+' ('+b.t+') – $'+b.p+'/día'):[];
+  const names=D?D.b.filter(b=>sel.has(b.k)).map(b=>b.n+' ('+b.t+') – $'+b.p+'/día'+(picks[b.k]?' · '+picks[b.k].d+' '+fdate(picks[b.k].a)+'–'+fdate(picks[b.k].b):'')):[];
   $('selList').textContent=names.length?names.join('\n'):'Ninguno todavía. Toca "Me interesa" en los billboards que te gusten.';
   $('selList').style.whiteSpace='pre-line';
 }
-$('grid').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);save();render();tray()});
+$('grid').addEventListener('click',e=>{if(e.target.closest('a'))return;const b=e.target.closest('button[data-k]');if(!b){const o=e.target.closest('.ph,h3,[data-open].seecal');if(o)openDt(o.closest('[data-open]').dataset.open);return}const k=b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);save();render();tray()});
 ['fTown','fSize','fMax','fFrom','fTo'].forEach(id=>$(id).addEventListener('change',render));
 $('fQ').addEventListener('input',render);
 $('regs').innerHTML=REGS.map(r=>`<button type="button" class="chip" aria-pressed="${r===reg}" data-r="${r}">${r}</button>`).join('');
@@ -215,7 +251,7 @@ $('form').addEventListener('submit',e=>{
   const v=id=>$(id).value.trim();
   if(!v('cName')||!(v('cTel')||v('cMail'))){$('err').style.display='block';return}
   $('err').style.display='none';
-  const names=D?D.b.filter(b=>sel.has(b.k)).map(b=>'- '+b.n+' ('+b.t+') $'+b.p+'/día'):[];
+  const names=D?D.b.filter(b=>sel.has(b.k)).map(b=>{const k=picks[b.k];return '- '+b.n+' ('+b.t+')'+(k?' · '+k.d+' $'+k.p+'/día · '+fdate(k.a)+' a '+fdate(k.b)+' ('+k.n+' días, $'+fmt(k.n*k.p)+')':' $'+b.p+'/día')}):[];
   const L=['Hola Ashly, quiero una propuesta de billboards.','','Nombre: '+v('cName')];
   if(v('cBiz'))L.push('Negocio / marca: '+v('cBiz'));
   if(v('cTel'))L.push('Teléfono: '+v('cTel'));
@@ -232,6 +268,61 @@ $('form').addEventListener('submit',e=>{
   $('out').classList.add('on');$('out').scrollIntoView({behavior:'smooth',block:'nearest'});
 });
 $('copy').addEventListener('click',()=>{const t=$('msg').textContent;navigator.clipboard.writeText(t).then(()=>{$('copy').textContent='¡Copiado!'},()=>{$('copy').textContent='Selecciona y copia el texto'})});
+
+let cur=null,cs=null,ce=null,cf=0;
+const WD=['L','M','M','J','V','S','D'];
+function openDt(k){
+  const b=D.b.find(x=>x.k===k);if(!b)return;cur=b;
+  const pk=picks[k];cf=pk?Math.max(0,b.f.findIndex(f=>f.d===pk.d)):0;
+  const ff=$('fFrom').value,ft=$('fTo').value;
+  cs=pk?dIdx(pk.a):(ff?dIdx(ff):null);ce=pk?dIdx(pk.b):(ff?dIdx(ft||ff):null);
+  if(cs!=null&&(cs<0||cs>29)){cs=ce=null}
+  $('dtImg').src='img/'+b.k+'.jpg';$('dtImg').alt='Billboard '+b.n;
+  $('dtN').textContent=b.n;
+  $('dtW').innerHTML=esc(b.r)+' · '+esc(b.t)+' · '+esc(b.s)+(b.pm?' · Prime':'')+' · '+fmt(b.v)+' vistas al día · <a href="https://www.google.com/maps?q='+b.la+','+b.lo+'" target="_blank" rel="noopener">Ver en mapa</a>';
+  drawDt();
+  const d=$('dt');if(d.showModal)d.showModal();else d.setAttribute('open','');
+  d.scrollTop=0;
+}
+function drawDt(){
+  const b=cur,f=b.f[cf];
+  $('dtSides').innerHTML=b.f.map((x,i)=>`<button type="button" class="side" data-i="${i}" aria-pressed="${i===cf}"><small>${esc(x.d)}</small><b>$${x.p}/día</b><small>${x.a.split('1').length-1} de 30 días libres</small></button>`).join('');
+  // calendar months
+  const first=new Date(D.start+'T00:00:00'),lo=Math.min(cs??99,ce??99),hi=Math.max(cs??-1,ce??-1);
+  let html='',m=-1,y=-1;
+  for(let i=0;i<30;i++){
+    const dt=new Date(first.getFullYear(),first.getMonth(),first.getDate()+i);
+    if(dt.getMonth()!==m){
+      if(m>=0)html+='</div></div>';
+      m=dt.getMonth();y=dt.getFullYear();
+      const mt=dt.toLocaleDateString('es-PR',{month:'long',year:'numeric'});html+=`<div class="cal-m"><div class="cal-t">${mt.charAt(0).toUpperCase()+mt.slice(1)}</div><div class="cal">`+WD.map(w=>`<span class="wd">${w}</span>`).join('');
+      const lead=(dt.getDay()+6)%7;for(let p=0;p<lead;p++)html+='<span></span>';
+    }
+    const ok=f.a[i]==='1',inr=cs!=null&&i>=lo&&i<=hi,edge=i===cs||i===ce;
+    html+=`<button type="button" class="day ${ok?'y':'n'}${inr?' in':''}${edge?' edge':''}" data-d="${i}" ${ok?'':'aria-disabled="true"'} aria-label="${dt.toLocaleDateString('es-PR',{weekday:'long',day:'numeric',month:'long'})}${ok?', disponible':', ocupado'}">${dt.getDate()}</button>`;
+  }
+  html+='</div></div>';$('dtCal').innerHTML=html;
+  const sum=$('dtSum'),go=$('dtGo');
+  if(cs==null){sum.className='sum';sum.innerHTML=`Escoge tus fechas para ver si está disponible y el total. <b>$${f.p}/día</b> · ${esc(f.d)}`;go.textContent='Me interesa este billboard';return}
+  const a=lo,z=(ce==null?cs:hi),n=z-a+1,busy=f.a.slice(a,z+1).split('').filter(c=>c==='0').length;
+  const da=addDays(D.start,a),db=addDays(D.start,z);
+  if(!busy){sum.className='sum ok';sum.innerHTML=`<span style="color:var(--ok);font-weight:700">✓ Disponible</span> del ${fdate(da)} al ${fdate(db)}<b class="t">${n} ${n===1?'día':'días'} × $${f.p} = $${fmt(n*f.p)}</b><small style="color:var(--mute)">${esc(f.d)} · Precio estimado, se confirma en tu propuesta.</small>`}
+  else{sum.className='sum bad';sum.innerHTML=`<span style="color:#f0a24a;font-weight:700">${busy} de ${n} días ocupados</span> en ${esc(f.d)}. Escoge otras fechas${b.f.length>1?' o el otro lado':''}, o solicítalas igual y te busco opciones.<b class="t">${n} ${n===1?'día':'días'} × $${f.p} = $${fmt(n*f.p)}</b>`}
+  go.textContent='Solicitar estas fechas';
+}
+$('dtSides').addEventListener('click',e=>{const x=e.target.closest('[data-i]');if(!x)return;cf=+x.dataset.i;drawDt()});
+$('dtCal').addEventListener('click',e=>{const x=e.target.closest('[data-d]');if(!x||x.getAttribute('aria-disabled'))return;const i=+x.dataset.d;
+  if(cs==null||ce!=null){cs=i;ce=null}else{ce=i;if(ce<cs){const t=cs;cs=ce;ce=t}}drawDt()});
+$('dtX').addEventListener('click',()=>$('dt').close());
+$('dt').addEventListener('click',e=>{if(e.target===$('dt'))$('dt').close()});
+$('dtGo').addEventListener('click',()=>{
+  const b=cur,f=b.f[cf];sel.add(b.k);
+  if(cs!=null){const a=Math.min(cs,ce??cs),z=Math.max(cs,ce??cs);picks[b.k]={d:f.d,p:f.p,a:addDays(D.start,a),b:addDays(D.start,z),n:z-a+1};
+    if(!$('cFrom').value||$('cFrom').value>picks[b.k].a)$('cFrom').value=picks[b.k].a;
+    if(!$('cTo').value||$('cTo').value<picks[b.k].b)$('cTo').value=picks[b.k].b;}
+  save();render();tray();$('dt').close();
+  $('trayT').textContent+=' ✓';
+});
 fetch('data.json').then(r=>r.json()).then(j=>{
   D=j;
   $('sCount').textContent=D.b.length;$('sMin').textContent='$'+Math.min(...D.b.map(b=>b.p));$('sUpd').textContent=fdate(D.updated);
